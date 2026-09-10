@@ -1,9 +1,14 @@
 # Bulk Button
 
-- Rebranding ID: 6704cb828ef16adc9a560065
-- User ID: 66fb87948fca2c7c96507984
-- App name: Bulk Button
-- Product name: Button Sender
+Bulk Button by Bulk Button.
 
-App logo: https://api.digibulkmarketing.com/media/rebranding/bulk-button/logo.png
-![App Logo](https://api.digibulkmarketing.com/media/rebranding/bulk-button/logo.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/bulk-button/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Bulk Button** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/bulk-button/releases/latest) and reinstall.
